@@ -1,0 +1,6 @@
+{
+  "name": "Coffeeshop",
+  "description": "A warm, responsive specialty coffee shop ordering and point-of-sale web application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
